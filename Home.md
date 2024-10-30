@@ -10,9 +10,9 @@ Una función anónima en Scala es una función que no tiene un nombre y se defin
 Una función anónima en Scala es una función que no tiene un nombre y se define usando el símbolo =>. En la parte izquierda del => van los parámetros, y en la parte derecha va el código que queremos ejecutar con esos parámetros.
 // Definimos una función anónima que suma dos números
 
-'''
+```
 val suma: (Int, Int) => Int = (a: Int, b: Int) => { a + b }
-'''
+```
 
 En esta función:
 
@@ -21,8 +21,10 @@ En esta función:
   
 Para usar esta función anónima, simplemente llamamos a suma y le pasamos los números:
 // Llamada a la función anónima a través de la variable suma
+```
 val resultado = suma(6, 4)
 println(s"El resultado de la suma es " + resultado)
+```
 Al ejecutar esto veremos que se va a mostrar el resultado de la suma que es: 10
 
 ### Funciones Lambda
@@ -35,13 +37,15 @@ Son funciones anonimas que se definen en el lugar donde se necesitan. Estas func
 ### Funcion con Nombre a Funcion sin Nombre
 
 #### Funcion con Nombre: 
-
+```
 def f(n: Int) = (1 to n).product
+```
 
 Esta función f calcula el producto de todos los números de 1 a n (equivalente al factorial de n). 
 Para cambiar esta funcion a una funcion sin nombre o anonima lo hacemos asi:
-
+```
 val producto = (n: Int) => (1 to n).product
+```
 
 (n: Int) => representa los parámetros de entrada de la función
 (1 to n).product es el cuerpo de la función, que calcula el producto de los números de 1 a n.
