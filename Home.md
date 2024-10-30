@@ -9,7 +9,10 @@ Una función anónima en Scala es una función que no tiene un nombre y se defin
 
 Una función anónima en Scala es una función que no tiene un nombre y se define usando el símbolo =>. En la parte izquierda del => van los parámetros, y en la parte derecha va el código que queremos ejecutar con esos parámetros.
 // Definimos una función anónima que suma dos números
+
+'''
 val suma: (Int, Int) => Int = (a: Int, b: Int) => { a + b }
+'''
 
 En esta función:
 
