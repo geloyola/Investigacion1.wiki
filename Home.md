@@ -5,7 +5,6 @@ Trabajo de investigacion de Programacion funcional y reactiva
 Una función sin nombre o anónima es un bloque de código que se define de forma directa, sin asignarle un nombre, y generalmente se utiliza en contextos donde una función solo se necesita una vez o se quiere mantener el código breve y claro.
 
 ### Definicion de Funciones Anónimas
-Una función anónima en Scala es una función que no tiene un nombre y se define usando el símbolo =>. En la parte izquierda del => van los parámetros, y en la parte derecha va el código que queremos ejecutar con esos parámetros.
 
 Una función anónima en Scala es una función que no tiene un nombre y se define usando el símbolo =>. En la parte izquierda del => van los parámetros, y en la parte derecha va el código que queremos ejecutar con esos parámetros.
 // Definimos una función anónima que suma dos números
